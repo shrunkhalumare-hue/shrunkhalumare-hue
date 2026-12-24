@@ -1,16 +1,26 @@
 ## Hi there 👋
+# About Me
+Hello! My name is Shrunkhal.
 
-<!--
-**shrunkhalumare-hue/shrunkhalumare-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a B.Sc Computer Science student.
 
-Here are some ideas to get you started:
+I am learning HTML, CSS, JavaScript and JSON.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am interested in web development and designing.
+
+My goal is to become a professional Web Developer.
+
+## My Skills
+- HTML
+- CSS
+- C Programming
+- Web Designing
+
+## My Hobbies
+1. Writing
+2. Reading Novels
+3. Embroidery
+
+Thank you for visiting my profile!
+
+
